@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="8" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-22T08:40:43 AST" name="Default suite" finished-at="2026-01-22T08:41:31 AST" duration-ms="48583">
+    <groups>
+    </groups>
+    <test started-at="2026-01-22T08:40:43 AST" name="Default test" finished-at="2026-01-22T08:41:31 AST" duration-ms="48583">
+      <class name="Automation.tests.EshopLoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:43 AST" name="setUp" finished-at="2026-01-22T08:40:48 AST" duration-ms="4774" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:48 AST" name="initPage" finished-at="2026-01-22T08:40:51 AST" duration-ms="2864" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="BlankLogin()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:51 AST" name="BlankLogin" finished-at="2026-01-22T08:40:51 AST" duration-ms="467" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BlankLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:51 AST" name="tearDown" finished-at="2026-01-22T08:40:52 AST" duration-ms="332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:52 AST" name="setUp" finished-at="2026-01-22T08:40:53 AST" duration-ms="1288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:53 AST" name="initPage" finished-at="2026-01-22T08:40:55 AST" duration-ms="2510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="EmailWithoutAtMarkLogin()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:55 AST" name="EmailWithoutAtMarkLogin" finished-at="2026-01-22T08:40:56 AST" duration-ms="417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EmailWithoutAtMarkLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:56 AST" name="tearDown" finished-at="2026-01-22T08:40:56 AST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:56 AST" name="setUp" finished-at="2026-01-22T08:40:57 AST" duration-ms="1089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:57 AST" name="initPage" finished-at="2026-01-22T08:40:59 AST" duration-ms="1453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="EmailWithoutDomainDotLogin()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:40:59 AST" name="EmailWithoutDomainDotLogin" finished-at="2026-01-22T08:41:00 AST" duration-ms="750" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EmailWithoutDomainDotLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:00 AST" name="tearDown" finished-at="2026-01-22T08:41:00 AST" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:00 AST" name="setUp" finished-at="2026-01-22T08:41:01 AST" duration-ms="1094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:01 AST" name="initPage" finished-at="2026-01-22T08:41:02 AST" duration-ms="1416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="EmailWithoutDomainLogin()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:02 AST" name="EmailWithoutDomainLogin" finished-at="2026-01-22T08:41:03 AST" duration-ms="401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EmailWithoutDomainLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:03 AST" name="tearDown" finished-at="2026-01-22T08:41:03 AST" duration-ms="364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:03 AST" name="setUp" finished-at="2026-01-22T08:41:04 AST" duration-ms="1043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:04 AST" name="initPage" finished-at="2026-01-22T08:41:06 AST" duration-ms="1511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="EmailWithoutUsernameLogin()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:06 AST" name="EmailWithoutUsernameLogin" finished-at="2026-01-22T08:41:06 AST" duration-ms="407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EmailWithoutUsernameLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:06 AST" name="tearDown" finished-at="2026-01-22T08:41:07 AST" duration-ms="364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:07 AST" name="setUp" finished-at="2026-01-22T08:41:08 AST" duration-ms="1077" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:08 AST" name="initPage" finished-at="2026-01-22T08:41:09 AST" duration-ms="1441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="LeadingSpaceEmailLogin()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:09 AST" name="LeadingSpaceEmailLogin" finished-at="2026-01-22T08:41:13 AST" duration-ms="4015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LeadingSpaceEmailLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:13 AST" name="tearDown" finished-at="2026-01-22T08:41:14 AST" duration-ms="453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:14 AST" name="setUp" finished-at="2026-01-22T08:41:15 AST" duration-ms="1072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:15 AST" name="initPage" finished-at="2026-01-22T08:41:16 AST" duration-ms="1522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="TrailingSpaceEmailLogin()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:16 AST" name="TrailingSpaceEmailLogin" finished-at="2026-01-22T08:41:20 AST" duration-ms="3862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TrailingSpaceEmailLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:20 AST" name="tearDown" finished-at="2026-01-22T08:41:20 AST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:20 AST" name="setUp" finished-at="2026-01-22T08:41:22 AST" duration-ms="1143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:22 AST" name="initPage" finished-at="2026-01-22T08:41:23 AST" duration-ms="1441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="UppercaseEmailLogin()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:23 AST" name="UppercaseEmailLogin" finished-at="2026-01-22T08:41:24 AST" duration-ms="736" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at org.testng.Assert.assertFalse(Assert.java:89)
+at Automation.tests.EshopLoginTest.UppercaseEmailLogin(EshopLoginTest.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UppercaseEmailLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:24 AST" name="tearDown" finished-at="2026-01-22T08:41:24 AST" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:24 AST" name="setUp" finished-at="2026-01-22T08:41:25 AST" duration-ms="1062" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:25 AST" name="initPage" finished-at="2026-01-22T08:41:27 AST" duration-ms="1586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="ValidLogin()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:27 AST" name="ValidLogin" finished-at="2026-01-22T08:41:31 AST" duration-ms="4111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.EshopLoginTest@131ff6fa]" started-at="2026-01-22T08:41:31 AST" name="tearDown" finished-at="2026-01-22T08:41:31 AST" duration-ms="490" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Automation.tests.EshopLoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
