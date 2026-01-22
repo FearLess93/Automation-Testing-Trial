@@ -21,31 +21,25 @@ The framework automates the **login functionality** of a demo e-commerce website
 ## 📁 Project Structure
 The project follows a layered structure to ensure maintainability and reusability.
 
+```plaintext
 Automation/
 ├── base/
-│ └── BaseTest.java
-│ └── Initializes WebDriver
-│ └── Handles browser setup and teardown
+│   └── BaseTest.java         # Initializes WebDriver, browser setup & teardown
 │
 ├── pages/
-│ └── LoginPage.java
-│ └── Page Object for login page
-│ └── Contains locators and page actions
+│   └── LoginPage.java        # Page Object for login page, locators & actions
 │
 ├── tests/
-│ └── EshopLoginTest.java
-│ └── TestNG test cases for login scenarios
+│   └── EshopLoginTest.java   # TestNG test cases for login scenarios
 │
 ├── utils/
-│ └── WebUtils.java
-│ └── Reusable helper methods
-│ └── Fluent Wait implementation
+│   └── WebUtils.java         # Reusable methods, Fluent Wait implementation
 │
 ├── listeners/
-│ └── TestListener.java
-│ └── TestNG listener for test execution events
+│   └── TestListener.java     # TestNG listener for execution events
 │
 └── README.md
+```
 ---
 
 ## ⏱ Synchronization Techniques
