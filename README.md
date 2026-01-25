@@ -1,7 +1,7 @@
 # Selenium Test Automation Framework (Java)
 
 ## 📌 Project Overview
-This project is a **Selenium WebDriver automation framework developed using Java and TestNG**.  
+This project is a **Selenium WebDriver automation framework developed using Java**.  
 It follows the **Page Object Model (POM)** design pattern and demonstrates **different Selenium synchronization techniques**.
 
 The framework automates the **login functionality** of a demo e-commerce website while applying industry-standard automation best practices.
