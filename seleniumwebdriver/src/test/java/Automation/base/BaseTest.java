@@ -21,6 +21,7 @@ public class BaseTest {
         WebDriverManager.chromedriver().setup();
         //WebDriverManager.edgedriver().setup();
         driver = new ChromeDriver();
+        //driver = new EdgeDriver();
         driver.manage().window().maximize();
         wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
